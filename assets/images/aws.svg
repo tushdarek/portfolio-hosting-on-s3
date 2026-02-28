@@ -1,0 +1,8 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00d1b2"/><stop offset="1" stop-color="#06a1ff"/></linearGradient></defs>
+<rect width="200" height="200" rx="16" fill="#051025"/>
+<g transform="translate(20,50)">
+<path d="M20 40c0-11 9-20 20-20h80c11 0 20 9 20 20v20H20z" fill="url(#g)" opacity="0.95"/>
+<text x="30" y="75" fill="#001219" font-weight="700" font-size="16">AWS</text>
+</g>
+</svg>
